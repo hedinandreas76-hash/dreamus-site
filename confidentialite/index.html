@@ -17,7 +17,7 @@
 </header>
 <main>
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour : 29 novembre 2026</p>
+<p class="updated">Dernière mise à jour : 13 décembre 2026</p>
 <p class="draft">Brouillon, à faire relire par un juriste.</p>
 
 <div class="summary">
@@ -54,7 +54,7 @@
 <li><strong>« Ton double »</strong> : un personnage qui te ressemble, que tu composes toi-même. Tu peux t'aider d'une photo, analysée une seule fois puis supprimée ;</li>
 <li><strong>« Plus tard »</strong> : des personnages génériques, sans photo.</li>
 </ul>
-<p>Une photo de ton visage traitée pour te représenter peut constituer une donnée biométrique au sens du RGPD (article 9). Elle n'est donc utilisée qu'avec ton <strong>consentement explicite</strong> : un écran dédié t'explique, avant la prise de vue, à quoi elle sert, qui la reçoit et combien de temps elle est gardée. Tu dois cocher une case pour l'accepter.</p>
+<p>Une photo de ton visage traitée pour te représenter peut constituer une donnée biométrique au sens du RGPD (article 9). Elle n'est donc utilisée qu'avec ton <strong>consentement explicite</strong> : un écran dédié t'explique, avant la prise de vue, à quoi elle sert, qui la reçoit et combien de temps elle est gardée. Tu dois cocher une case pour l'accepter. La version de ce texte que tu as acceptée est enregistrée avec la date (version actuelle : 2026-11-v4). Si le texte change sur le fond, nous te redemandons ton accord, et ta photo n'est plus utilisée tant que tu ne l'as pas redonné.</p>
 <ul>
 <li><strong>Où elle est rangée</strong> : dans un espace de stockage privé chez notre hébergeur Supabase, dans l'Union européenne. Tes amis ne voient jamais ta photo.</li>
 <li><strong>Avec « Toi, en vrai »</strong> : à chaque rêve, elle est transmise à fal.ai par un lien temporaire, le temps de la génération, sans être déposée sur leurs serveurs de stockage. fal.ai la fait traiter par Google (modèle Nano Banana 2) ou, en cas de panne seulement, par Black Forest Labs (Allemagne, modèle FLUX.2).</li>
@@ -67,6 +67,7 @@
 <ul>
 <li><strong>Tes rêves sont privés par défaut.</strong> Tu choisis de partager un rêve : tes amis (et seulement eux) le voient alors pendant 24 heures. Tu peux retirer le partage à tout moment.</li>
 <li>Tes amis voient ton nom affiché, ton nom d'utilisateur, ta photo de profil, tes réactions et tes commentaires sur les rêves qu'ils voient.</li>
+<li>Ton profil public (nom, nom d'utilisateur, photo, nombre d'amis) est visible par tes amis, par les personnes avec qui une demande d'ami est en cours, et par celles qui voient un de tes commentaires. Seuls tes amis voient combien de rêves tu partages en ce moment.</li>
 <li>Une personne peut te retrouver seulement si elle connaît ton nom d'utilisateur exact. Il n'existe pas d'annuaire des comptes.</li>
 <li>Si tu bloques quelqu'un, ou s'il te bloque, vous ne voyez plus vos rêves, commentaires et réactions respectifs.</li>
 </ul>
@@ -82,10 +83,10 @@
 <h2>6. Nos prestataires (sous-traitants)</h2>
 <table>
 <tr><th>Prestataire</th><th>Rôle</th><th>Données concernées</th><th>Lieu</th></tr>
-<tr><td>Supabase</td><td>Hébergement : base de données, stockage des images et photos, connexion, fonctions serveur</td><td>Toutes les données de l'app</td><td>Union européenne</td></tr>
+<tr><td>Supabase</td><td>Hébergement : base de données, stockage des images et photos, connexion (dont l'envoi des codes de connexion pour l'instant), fonctions serveur</td><td>Toutes les données de l'app</td><td>Union européenne</td></tr>
 <tr><td>fal.ai, qui fait appel à Google (Nano Banana 2) et, en secours, à Black Forest Labs (FLUX.2)</td><td>Création des images de tes rêves</td><td>Description de la scène tirée de ton rêve ; ta photo de référence si tu as choisi « Toi, en vrai »</td><td>États-Unis et autres pays ; Black Forest Labs : Allemagne</td></tr>
 <tr><td>OpenAI</td><td>Réécriture du texte de ton rêve et préparation des scènes ; analyse de ta photo pour créer ton double (une fois) ; vérification automatique des commentaires avant publication</td><td>Texte du rêve, photo (double uniquement), texte des commentaires</td><td>États-Unis</td></tr>
-<tr><td>Resend</td><td>Envoi des e-mails : codes de connexion, alertes de signalement à l'équipe</td><td>Adresse e-mail ; pour les alertes, des identifiants techniques (jamais le texte d'un rêve ou d'un commentaire)</td><td>États-Unis <span class="todo">région d'envoi à confirmer</span></td></tr>
+<tr><td>Resend</td><td>Envoi des e-mails : alertes de signalement à l'équipe et, bientôt, codes de connexion</td><td>Adresse e-mail ; pour les alertes, des identifiants techniques (jamais le texte d'un rêve ou d'un commentaire)</td><td>États-Unis <span class="todo">région d'envoi à confirmer</span></td></tr>
 <tr><td>Apple</td><td>Reconnaissance vocale de la dictée ; distribution de l'app</td><td>Ta voix pendant la dictée (traitée par Apple, sur l'appareil quand c'est possible)</td><td>Selon Apple</td></tr>
 </table>
 <p>Nous demandons à ces prestataires de ne pas conserver tes demandes au-delà du nécessaire : par exemple, fal.ai ne garde pas les images dans son historique, et OpenAI ne stocke pas les textes de rêves envoyés. Ces prestataires peuvent toutefois conserver une demande quelque temps selon leurs propres conditions, notamment pour détecter les abus. Les données envoyées par API à OpenAI ne servent pas à entraîner ses modèles. Les images créées par Nano Banana 2 portent un filigrane invisible (SynthID) qui indique qu'elles ont été générées par une IA.</p>

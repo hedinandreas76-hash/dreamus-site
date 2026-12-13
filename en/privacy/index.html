@@ -17,7 +17,7 @@
 </header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: November 29, 2026</p>
+<p class="updated">Last updated: December 13, 2026</p>
 <p class="draft">Draft, to be reviewed by a lawyer.</p>
 <p>This is a translation; the French version prevails in case of difference.</p>
 
@@ -55,7 +55,7 @@
 <li><strong>"Your twin"</strong>: a character that looks like you, which you design yourself. You can start from a photo, analyzed once and then deleted;</li>
 <li><strong>"Later"</strong>: generic characters, no photo.</li>
 </ul>
-<p>A photo of your face processed to depict you may be biometric data under the GDPR (Article 9). It is therefore only used with your <strong>explicit consent</strong>: before you take the photo, a dedicated screen explains what it is used for, who receives it and how long it is kept. You must tick a box to accept.</p>
+<p>A photo of your face processed to depict you may be biometric data under the GDPR (Article 9). It is therefore only used with your <strong>explicit consent</strong>: before you take the photo, a dedicated screen explains what it is used for, who receives it and how long it is kept. You must tick a box to accept. The version of this text you accepted is recorded with the date (current version: 2026-11-v4). If the text changes in substance, we ask for your consent again, and your photo is not used until you give it.</p>
 <ul>
 <li><strong>Where it is stored</strong>: in private storage at our host Supabase, in the European Union. Your friends never see your photo.</li>
 <li><strong>With "The real you"</strong>: for each dream, it is sent to fal.ai through a temporary link, only for the duration of the generation, and is not placed on their storage servers. fal.ai has it processed by Google (Nano Banana 2 model) or, only in case of outage, by Black Forest Labs (Germany, FLUX.2 model).</li>
@@ -68,6 +68,7 @@
 <ul>
 <li><strong>Your dreams are private by default.</strong> When you choose to share a dream, your friends (and only them) can see it for 24 hours. You can stop sharing at any time.</li>
 <li>Your friends see your display name, username, profile photo, and your reactions and comments on the dreams they can see.</li>
+<li>Your public profile (name, username, photo, number of friends) is visible to your friends, to people with whom a friend request is pending, and to people who can see one of your comments. Only your friends see how many dreams you are sharing right now.</li>
 <li>Someone can find you only if they know your exact username. There is no directory of accounts.</li>
 <li>If you block someone, or they block you, you no longer see each other's dreams, comments and reactions.</li>
 </ul>
@@ -83,10 +84,10 @@
 <h2>6. Our service providers (processors)</h2>
 <table>
 <tr><th>Provider</th><th>Role</th><th>Data involved</th><th>Location</th></tr>
-<tr><td>Supabase</td><td>Hosting: database, storage of images and photos, sign-in, server functions</td><td>All app data</td><td>European Union</td></tr>
+<tr><td>Supabase</td><td>Hosting: database, storage of images and photos, sign-in (including sending sign-in codes for now), server functions</td><td>All app data</td><td>European Union</td></tr>
 <tr><td>fal.ai, using Google (Nano Banana 2) and, as a fallback, Black Forest Labs (FLUX.2)</td><td>Creating your dream images</td><td>Scene descriptions derived from your dream; your reference photo if you chose "The real you"</td><td>United States and other countries; Black Forest Labs: Germany</td></tr>
 <tr><td>OpenAI</td><td>Rewriting your dream text and preparing scenes; analyzing your photo to create your twin (once); automatic review of comments before publication</td><td>Dream text, photo (twin only), comment text</td><td>United States</td></tr>
-<tr><td>Resend</td><td>Sending emails: sign-in codes, report alerts to the team</td><td>Email address; for alerts, technical identifiers (never the text of a dream or comment)</td><td>United States <span class="todo">sending region to be confirmed</span></td></tr>
+<tr><td>Resend</td><td>Sending emails: report alerts to the team and, soon, sign-in codes</td><td>Email address; for alerts, technical identifiers (never the text of a dream or comment)</td><td>United States <span class="todo">sending region to be confirmed</span></td></tr>
 <tr><td>Apple</td><td>Speech recognition for dictation; app distribution</td><td>Your voice while dictating (processed by Apple, on device when possible)</td><td>Per Apple</td></tr>
 </table>
 <p>We ask these providers not to keep your requests longer than necessary: for example, fal.ai does not keep images in its history and OpenAI does not store the dream texts sent. These providers may still keep a request for some time under their own terms, in particular to detect abuse. Data sent to OpenAI through its API is not used to train its models. Images created by Nano Banana 2 carry an invisible watermark (SynthID) indicating they were AI-generated.</p>
